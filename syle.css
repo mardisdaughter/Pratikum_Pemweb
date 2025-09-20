@@ -1,0 +1,44 @@
+/* Umum */
+body {
+  background-color: #8f9aa5; /* abu muda */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Judul halaman */
+h2 {
+  color: #343a40;
+  margin-bottom: 20px;
+}
+
+/* Table */
+.table th {
+  text-align: center;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* Tombol */
+.btn {
+  border-radius: 20px;
+}
+
+/* Form */
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
